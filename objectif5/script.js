@@ -1,12 +1,12 @@
-// script.js - Objectif 5 : ajouter une ligne au tableau dynamique (JavaScript natif)
+
 
 document.addEventListener("DOMContentLoaded", function () {
     var tbody = document.getElementById("membersBody");
     var addButton = document.getElementById("addRowBtn");
 
     addButton.addEventListener("click", function () {
-        // On copie la première ligne du tableau comme modèle
-        var newRow = tbody.rows[0].cloneNode(false);
+     
+        var newRow = tbody.rows[0].cloneNode(true);
 
         // On vide les champs de la copie
         var fields = newRow.querySelectorAll("input, select");

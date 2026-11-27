@@ -190,7 +190,7 @@ tbody td:first-child { background-color: lightgray; }
     display: flex;
     gap: 2%;                  
     width: 100%;
-    animation: defilement 40s linear infinite;
+    animation: defilement 40s ease-in-out infinite;;
 }
 
 .slides img {
@@ -205,11 +205,14 @@ tbody td:first-child { background-color: lightgray; }
     animation-play-state: paused;
 }
 
-
 @keyframes defilement {
-    from { transform: translateX(-408%); } /*de gauche à droite*/
-    to   { transform: translateX(0); }
+    0%,  10% { transform: translateX(-408%); }   
+    25%, 35% { transform: translateX(-306%); }   
+    50%, 60% { transform: translateX(-204%); }
+    75%, 85% { transform: translateX(-102%); }
+    100%     { transform: translateX(0); }       
 }
+
  /* ---------- Smartphones ---------- */
 @media (max-width: 600px) {
     h1 {
